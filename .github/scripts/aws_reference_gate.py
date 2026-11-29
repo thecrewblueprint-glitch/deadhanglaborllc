@@ -9,6 +9,7 @@ After cutover use --require-zero to forbid all AWS references in first-party sit
 import argparse
 import json
 import hashlib
+import html
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -32,7 +33,8 @@ def scan(root):
         rel = file.relative_to(root)
         if any(part in EXCLUDED_DIRS for part in rel.parts[:-1]):
             continue
-        for raw in AWS_URL.findall(file.read_text(encoding="utf-8-sig")):
+        source = html.unescape(file.read_text(encoding="utf-8-sig")).replace(r'\/','/')
+        for raw in AWS_URL.findall(source):
             normalized = "https:" + raw if raw.startswith("//") else raw
             found.setdefault(normalized, set()).add(rel.as_posix())
     return found
