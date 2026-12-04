@@ -77,6 +77,27 @@ class WebsiteAwsGate(unittest.TestCase):
             self.assertTrue(audit(baseline(), observed)["ok"])
             self.assertFalse(audit(baseline(), observed, require_zero=True)["ok"])
 
+    def test_query_only_aws_url_does_not_inherit_bare_host_allowance(self):
+        b = baseline()
+        b["asset_rows"][0]["url"] = "https://fixture.cloudfront.net"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text(
+                '<img src="https://fixture.cloudfront.net?token=SYNTHETIC">', encoding="utf-8")
+            observed = scan(root)
+            self.assertEqual(set(observed), {"https://fixture.cloudfront.net?token=SYNTHETIC"})
+            result = audit(b, observed)
+            self.assertFalse(result["ok"])
+            self.assertNotIn("SYNTHETIC", json.dumps(result))
+
+    def test_host_suffix_is_not_aws_and_port_is_not_truncated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text(
+                '<img src="https://fixture.cloudfront.net.example.org/a">'
+                '<img src="https://fixture.cloudfront.net:443/a">', encoding="utf-8")
+            self.assertEqual(set(scan(root)), {"https://fixture.cloudfront.net:443/a"})
+
     def test_baseline_integrity_is_not_silently_ignored(self):
         b = baseline()
         b["unique_external_urls"] = 99
