@@ -10,15 +10,9 @@ import argparse
 import json
 import hashlib
 import html
-import re
 from pathlib import Path
-from urllib.parse import urlsplit
-from aws_artifact_gate import audit_artifact
+from aws_artifact_gate import audit_artifact, URL as AWS_URL
 
-AWS_URL = re.compile(
-    r"(?:(?:https?:)?//)(?:[A-Za-z0-9-]+\.)*(?:cloudfront\.net|amazonaws\.com)(?:/[^\s\"'<>)]*)?",
-    re.IGNORECASE,
-)
 SOURCE_EXTENSIONS = {".html", ".css", ".js"}
 EXCLUDED_DIRS = {".git", ".github", "_site", "docs", "preview",
                  "credentials", "node_modules", "__pycache__"}
