@@ -42,6 +42,12 @@ jobs:
             --exclude='LICENSE' \
             --exclude='.htaccess' \
             --exclude='_ref-*' \
+            --exclude='/CLAUDE.md' \
+            --exclude='/NOTICE.md' \
+            --exclude='/docs/' \
+            --exclude='/credentials/' \
+            --exclude='/assets/credentials/' \
+            --exclude='/assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume.pdf' \
             ./ _site/
 
       - name: Validate production artifact
@@ -136,6 +142,16 @@ jobs:
 
           print("Production artifact validation passed.")
 
+      - name: Audit artifact against reviewed public manifest
+        # Owner publication policy (2026-12-05): private by default for
+        # credentials/certificates, internal instructions and internal audits.
+        # Every deployed file must match the reviewed path/SHA-256 manifest.
+        run: |
+          python .github/scripts/aws_reference_gate.py \
+            --artifact-root _site \
+            --reviewed-manifest .github/public-artifact-manifest.json \
+            --manifest-sha256 "$(tr -d '[:space:]' < .github/public-artifact-manifest.sha256)"
+
   deploy:
     if: github.event_name != 'pull_request'
     needs: validate
@@ -172,6 +188,12 @@ jobs:
             --exclude='LICENSE' \
             --exclude='.htaccess' \
             --exclude='_ref-*' \
+            --exclude='/CLAUDE.md' \
+            --exclude='/NOTICE.md' \
+            --exclude='/docs/' \
+            --exclude='/credentials/' \
+            --exclude='/assets/credentials/' \
+            --exclude='/assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume.pdf' \
             ./ _site/
 
       - name: Setup Pages
