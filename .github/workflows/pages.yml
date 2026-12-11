@@ -37,6 +37,8 @@ jobs:
             --exclude='.claude/' \
             --exclude='preview/' \
             --exclude='*.zip' \
+            --exclude='*.pdf' \
+            --exclude='/js/resume-pdf.js' \
             --exclude='AGENTS.md' \
             --exclude='README.md' \
             --exclude='LICENSE' \
@@ -183,6 +185,8 @@ jobs:
             --exclude='.claude/' \
             --exclude='preview/' \
             --exclude='*.zip' \
+            --exclude='*.pdf' \
+            --exclude='/js/resume-pdf.js' \
             --exclude='AGENTS.md' \
             --exclude='README.md' \
             --exclude='LICENSE' \
@@ -195,6 +199,13 @@ jobs:
             --exclude='/assets/credentials/' \
             --exclude='/assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume.pdf' \
             ./ _site/
+
+      - name: Audit exact deploy artifact against reviewed public manifest
+        run: |
+          python .github/scripts/aws_reference_gate.py \
+            --artifact-root _site \
+            --reviewed-manifest .github/public-artifact-manifest.json \
+            --manifest-sha256 "$(tr -d '[:space:]' < .github/public-artifact-manifest.sha256)"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

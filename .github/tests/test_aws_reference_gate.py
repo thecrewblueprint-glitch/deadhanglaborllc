@@ -49,6 +49,55 @@ class WebsiteAwsGate(unittest.TestCase):
             })
             self.assertEqual(found["https://d111.cloudfront.net/example.jpg"], {"index.html"})
 
+    def test_escaped_new_aws_references_are_denied_without_logging(self):
+        cases = {
+            "index.html": '<img src="https:&#47;&#47;new.cloudfront.net/image.jpg?token=SECRET">',
+            "script.js": r'const url = "https:\/\/new.s3.amazonaws.com/object?token=SECRET";',
+        }
+        for name, content in cases.items():
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / name).write_text(content, encoding="utf-8")
+                observed = scan(root)
+                self.assertEqual(len(observed), 1)
+                for require_zero in (False, True):
+                    result = audit(baseline(), observed, require_zero=require_zero)
+                    self.assertFalse(result["ok"])
+                    self.assertFalse(result["zero_aws_refs"])
+                    self.assertEqual(result["new_aws_url_count"], 1)
+                    self.assertNotIn("SECRET", json.dumps(result))
+
+    def test_escaped_known_aws_reference_preserves_legacy_allowance(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text('<img src="https:&#x2f;&#x2f;d111.cloudfront.net/example.jpg">', encoding="utf-8")
+            (root / "script.js").write_text(r'const url = "https:\/\/d111.cloudfront.net/example.jpg";', encoding="utf-8")
+            observed = scan(root)
+            self.assertEqual(observed, {"https://d111.cloudfront.net/example.jpg": {"index.html", "script.js"}})
+            self.assertTrue(audit(baseline(), observed)["ok"])
+            self.assertFalse(audit(baseline(), observed, require_zero=True)["ok"])
+
+    def test_query_only_aws_url_does_not_inherit_bare_host_allowance(self):
+        b = baseline()
+        b["asset_rows"][0]["url"] = "https://fixture.cloudfront.net"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text(
+                '<img src="https://fixture.cloudfront.net?token=SYNTHETIC">', encoding="utf-8")
+            observed = scan(root)
+            self.assertEqual(set(observed), {"https://fixture.cloudfront.net?token=SYNTHETIC"})
+            result = audit(b, observed)
+            self.assertFalse(result["ok"])
+            self.assertNotIn("SYNTHETIC", json.dumps(result))
+
+    def test_host_suffix_is_not_aws_and_port_is_not_truncated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text(
+                '<img src="https://fixture.cloudfront.net.example.org/a">'
+                '<img src="https://fixture.cloudfront.net:443/a">', encoding="utf-8")
+            self.assertEqual(set(scan(root)), {"https://fixture.cloudfront.net:443/a"})
+
     def test_baseline_integrity_is_not_silently_ignored(self):
         b = baseline()
         b["unique_external_urls"] = 99

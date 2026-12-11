@@ -80,11 +80,6 @@
   "sha256": "70792ba3bd38bded0f12fc33373979576fd42a377af5dcb13303a341cfa23e4c"
  },
  {
-  "path": "assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume_2026-11-17.pdf",
-  "sha256": "750b4af482aa70ec37f35ad733e6e4947d7f2c2da58a1535e1e4dfad89cd74e8",
-  "publication_review": "privacy_and_publication_verified"
- },
- {
   "path": "contact.html",
   "sha256": "78b01d6d5307a64e5a970929d1bb1c547f0034ba500f841dd37361df94c76aeb"
  },
@@ -250,7 +245,7 @@
  },
  {
   "path": "index.html",
-  "sha256": "6e6b4f27e4e0f38c3349da18334457e1266ca6eae3ef76f72ef3a43caee8b7f4"
+  "sha256": "c7bc4acaaaa6ecf6f8e5022a8443ae85921678953e8c4733dbea9a762a4e19d5"
  },
  {
   "path": "js/main.js",
@@ -259,10 +254,6 @@
  {
   "path": "js/portfolio-carousel.js",
   "sha256": "439493c0ff688704f631c4a4d141c5aa617a4ffe887cdebc6a90dc02689157b7"
- },
- {
-  "path": "js/resume-pdf.js",
-  "sha256": "8b2f45f4ca8a6b5ad9e83ba8c943692f4fffa779f4213535abeeee0f3020682c"
  },
  {
   "path": "logo1-primary.png",
