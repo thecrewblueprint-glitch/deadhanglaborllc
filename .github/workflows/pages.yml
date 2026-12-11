@@ -2,7 +2,7 @@ name: Validate and deploy static site to GitHub Pages
 
 on:
   pull_request:
-    types: [ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review]
     branches: ["main"]
   push:
     branches: ["main"]
@@ -18,6 +18,12 @@ jobs:
       - name: Checkout proposed state
         uses: actions/checkout@v4
 
+      - name: Run offline AWS-reference safety tests
+        run: python -m unittest discover -s .github/tests -p 'test_*.py' -v
+
+      - name: Refuse unreviewed new AWS site dependencies
+        run: python .github/scripts/aws_reference_gate.py
+
       - name: Build clean Pages artifact
         shell: bash
         run: |
@@ -31,11 +37,19 @@ jobs:
             --exclude='.claude/' \
             --exclude='preview/' \
             --exclude='*.zip' \
+            --exclude='*.pdf' \
+            --exclude='/js/resume-pdf.js' \
             --exclude='AGENTS.md' \
             --exclude='README.md' \
             --exclude='LICENSE' \
             --exclude='.htaccess' \
             --exclude='_ref-*' \
+            --exclude='/CLAUDE.md' \
+            --exclude='/NOTICE.md' \
+            --exclude='/docs/' \
+            --exclude='/credentials/' \
+            --exclude='/assets/credentials/' \
+            --exclude='/assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume.pdf' \
             ./ _site/
 
       - name: Validate production artifact
@@ -130,6 +144,16 @@ jobs:
 
           print("Production artifact validation passed.")
 
+      - name: Audit artifact against reviewed public manifest
+        # Owner publication policy (2026-12-05): private by default for
+        # credentials/certificates, internal instructions and internal audits.
+        # Every deployed file must match the reviewed path/SHA-256 manifest.
+        run: |
+          python .github/scripts/aws_reference_gate.py \
+            --artifact-root _site \
+            --reviewed-manifest .github/public-artifact-manifest.json \
+            --manifest-sha256 "$(tr -d '[:space:]' < .github/public-artifact-manifest.sha256)"
+
   deploy:
     if: github.event_name != 'pull_request'
     needs: validate
@@ -161,12 +185,27 @@ jobs:
             --exclude='.claude/' \
             --exclude='preview/' \
             --exclude='*.zip' \
+            --exclude='*.pdf' \
+            --exclude='/js/resume-pdf.js' \
             --exclude='AGENTS.md' \
             --exclude='README.md' \
             --exclude='LICENSE' \
             --exclude='.htaccess' \
             --exclude='_ref-*' \
+            --exclude='/CLAUDE.md' \
+            --exclude='/NOTICE.md' \
+            --exclude='/docs/' \
+            --exclude='/credentials/' \
+            --exclude='/assets/credentials/' \
+            --exclude='/assets/Aaron_Bowman_Deadhang_Labor_Travel_Resume.pdf' \
             ./ _site/
+
+      - name: Audit exact deploy artifact against reviewed public manifest
+        run: |
+          python .github/scripts/aws_reference_gate.py \
+            --artifact-root _site \
+            --reviewed-manifest .github/public-artifact-manifest.json \
+            --manifest-sha256 "$(tr -d '[:space:]' < .github/public-artifact-manifest.sha256)"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
