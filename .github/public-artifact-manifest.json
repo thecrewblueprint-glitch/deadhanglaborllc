@@ -65,7 +65,7 @@
  },
  {
   "path": "about.html",
-  "sha256": "3347b83c24238767268b9953e6d7557fed16363ea898dd90ad277d517e38ee86"
+  "sha256": "1adf12124d5e9713c8e5949a01bc332768387b3c65669b046c9ceaf814f531b5"
  },
  {
   "path": "android-chrome-192.png",
@@ -81,11 +81,11 @@
  },
  {
   "path": "contact.html",
-  "sha256": "78b01d6d5307a64e5a970929d1bb1c547f0034ba500f841dd37361df94c76aeb"
+  "sha256": "ff4de27775cb7a5ec57278cab3307e34e7c6084759a7fa3fb41beb28c41cadc2"
  },
  {
   "path": "cookies.html",
-  "sha256": "f0bc533ac0577ea7003878e30ff472a9f91f1fbfaecc58e74552e90c1fb69a3b"
+  "sha256": "0bf17765edf521197d385c1ba7c6a0016ff4654a9f15cd40b868ff001813ffa1"
  },
  {
   "path": "css/home-redesign.css",
@@ -124,12 +124,116 @@
   "sha256": "129d46ea085f2f5bbb70583d966bb0b1041c63b5f7f4945a872095e19f2a9e54"
  },
  {
+  "path": "images/about-teaser.jpg",
+  "sha256": "87e7a0d051ccca2b7222fd84c78afbbbd0dad8eda9d44682e5c70aef3504a828"
+ },
+ {
+  "path": "images/arena-1.jpg",
+  "sha256": "55490ddd05e6ab9f0d01f6d401db8b350390368b67f382ed69df3043137f2162"
+ },
+ {
+  "path": "images/arena-2.jpg",
+  "sha256": "1e0a0042a045eec564bdb863f3b61a8b49ae914529274a2ff927cfd007554aed"
+ },
+ {
+  "path": "images/arena-3.jpg",
+  "sha256": "a024b29910b6f099d432713888824a7179711c4368b0f4063ede8240a16018d6"
+ },
+ {
+  "path": "images/arena-4.jpg",
+  "sha256": "dc311f04a84d8ac384bfa76fb1b66a1b0bf5d49339fb19fcc1ed5fb55d13904a"
+ },
+ {
+  "path": "images/arena-5.jpg",
+  "sha256": "8f942b7f5d9ad924cadc06bc4016bcc4d1acc8c2233d72358c4de4e8d2d007c7"
+ },
+ {
+  "path": "images/arena-6.jpg",
+  "sha256": "9f9e07bae4d2dfb741a34b418105700e0b59ef9b77e56dec19a7280513af3f4b"
+ },
+ {
+  "path": "images/arena-7.jpg",
+  "sha256": "1b640c858d2c796b11a1a937f733470b8ae2494e6201d2fad02f6a9cfa8e9f4f"
+ },
+ {
+  "path": "images/arena-8.jpg",
+  "sha256": "0e30bc6dc96c357cad8c558232f343b836670bb936e5b6d02123b88b009a6ac3"
+ },
+ {
+  "path": "images/arena-9.jpg",
+  "sha256": "b9054418875ed1c3caa66c966cab2c1a4251e1c78ef2d4919ffd701e0db27b14"
+ },
+ {
+  "path": "images/country-thunder-wisconsin-1.jpg",
+  "sha256": "33be48468e4faa1ffe9bcc7f918180d6331987421315946c3e9bfa3b6e2d21cd"
+ },
+ {
+  "path": "images/country-thunder-wisconsin-2.jpg",
+  "sha256": "e8c84032d20e5cb85ed5652cea7df3cc0681be9e8c6aea6bfc1fb9eba0c85343"
+ },
+ {
+  "path": "images/country-thunder-wisconsin-3.jpg",
+  "sha256": "c95221969ac28fb5fb05afaa51f02abf0b4aac6036574aec71abd1e6f3c9a629"
+ },
+ {
+  "path": "images/country-thunder-wisconsin-4.jpg",
+  "sha256": "1277f902577deaa5093b68d37ac62e621e27a3719cbbd3370e648b28c8b70729"
+ },
+ {
+  "path": "images/country-thunder-wisconsin-5.jpg",
+  "sha256": "bbc95999e5d5990546aaa24a2958fd929d6ce1a083f60fd6576a6e812d47310d"
+ },
+ {
   "path": "images/country-thunder-wisconsin-backstage.jpg",
   "sha256": "b7e28d67203908deb75488ae2c3c8232b9050ea55e49a3c4ea0e581d786db233"
  },
  {
   "path": "images/country-thunder-wisconsin-main-stage.jpg",
   "sha256": "c687ecf3c2695b19bb642a871a82d2170d0b87024739d3582aa23bdb9d581776"
+ },
+ {
+  "path": "images/festival-1.jpg",
+  "sha256": "13e9ff1ce5f580bd56924ee289182f28c61b1b3cd9c531726da18e7e71c4612c"
+ },
+ {
+  "path": "images/festival-10.jpg",
+  "sha256": "bf9e0926fd883044c878aa41b08ce7e251a5e3f2fd68bc434f2c2eb466c35be4"
+ },
+ {
+  "path": "images/festival-11.jpg",
+  "sha256": "89a317589e09b9562fb467ec3c44406ff8903096cad7b4e2a8f310adbbfe1316"
+ },
+ {
+  "path": "images/festival-12.jpg",
+  "sha256": "b4167ab69d2db03294d5b9e1a4aaa5e4e1f36cff77f44503516409841fc40eec"
+ },
+ {
+  "path": "images/festival-2.jpg",
+  "sha256": "6cf1c204ef83c4b51ac651012c1edb7e7ec1e564aa01ea040e6df21607ab1c7d"
+ },
+ {
+  "path": "images/festival-3.jpg",
+  "sha256": "42456297a1be70e0da49c72b9961f365b30bc572f018f90bbddcd41a3ed5e2e7"
+ },
+ {
+  "path": "images/festival-4.jpg",
+  "sha256": "9b62917986fa74f62abd09c6b2353e1261554a682bbe1880e332595c80630370"
+ },
+ {
+  "path": "images/festival-5.jpg",
+  "sha256": "b5677783259a623119cf4756af2f9348819083b541a5d47982b81134c89303d4"
+ },
+ {
+  "path": "images/festival-7.jpg",
+  "sha256": "328ee298ffd10f6d36cf24d7b2071a6ac1c16f23e4a545bd4c08944e01bb51b1"
+ },
+ {
+  "path": "images/festival-8.jpg",
+  "sha256": "f4e824d0626453f7a644c66200c89c7a9db980295458ecb1c073ad71a57cccba"
+ },
+ {
+  "path": "images/festival-9.jpg",
+  "sha256": "eb96a43de08f60168453f63f0a5d81c9db9e5b4dc962e58d7a57953d7961ac5f"
  },
  {
   "path": "images/gallery-1.jpg",
@@ -212,6 +316,14 @@
   "sha256": "7747105fa4d6788313b3b4c0dd997768cc4df773fe5ff801274e96ce9eeda7e5"
  },
  {
+  "path": "images/headshot.jpg",
+  "sha256": "2616651a09e2e498e11e5f8c7f86c1ff9397da8b71a07703da881b5951c70ebb"
+ },
+ {
+  "path": "images/hero-bg.jpg",
+  "sha256": "1577203c88e0f02ebb6b461732013cc7f113750e0058b308344676e5f3387702"
+ },
+ {
   "path": "images/icons/apple-touch-icon.png",
   "sha256": "70792ba3bd38bded0f12fc33373979576fd42a377af5dcb13303a341cfa23e4c"
  },
@@ -236,6 +348,14 @@
   "sha256": "4faae991ba49ec2329af4aca8c84fc772090b4347a334425dbddba3bcb9d741b"
  },
  {
+  "path": "images/portfolio-1.jpg",
+  "sha256": "c7c9ed1fdc9031b6ffc48d0ae5c3fece59c90e294be53e48e47bdbedc725e314"
+ },
+ {
+  "path": "images/spotlight-1.jpg",
+  "sha256": "6e4c45e646c1ddcc8930fa2160c53daa5f2297414f17155a0fe7197b1806bbd9"
+ },
+ {
   "path": "images/spotlight-2.jpg",
   "sha256": "3d613e701f1d69524caa646c6b2dfd13dbd1e13164506fc1089720e8944e1569"
  },
@@ -244,8 +364,20 @@
   "sha256": "5008ea06e4966da62db3d52b31b9a0a1605b00684c3b25587210ebdd4c55bcd8"
  },
  {
+  "path": "images/spotlight-4.jpg",
+  "sha256": "1c7e2fb8d8d488bcc85f1eb86cef3dffff3c4d05dcc151188f445bbd80942494"
+ },
+ {
+  "path": "images/spotlight-5.jpg",
+  "sha256": "3d68d2f177816eeb71cc21297b230a1d455af7e3c92387fd8dbfc5fb292b97e2"
+ },
+ {
+  "path": "images/spotlight-6.jpg",
+  "sha256": "7b9234aae8ae216125c5f4ef4720f1797252c31f120d071b232ccb7038b8de1c"
+ },
+ {
   "path": "index.html",
-  "sha256": "c7bc4acaaaa6ecf6f8e5022a8443ae85921678953e8c4733dbea9a762a4e19d5"
+  "sha256": "5ec1e431bd7ff4a383cc2a546fc7eb56c50233cd3fd3b39189a9cc5b9134cc14"
  },
  {
   "path": "js/main.js",
@@ -329,11 +461,11 @@
  },
  {
   "path": "portfolio.html",
-  "sha256": "0f43ed698aee8c4191b68e7345d3e4a6cb5da407c66e27724b70c6c8e66f4aeb"
+  "sha256": "da583f41005d2e7ded7a421a3be5aa4ce8dee4ee125ab03df7a664fd712af3d1"
  },
  {
   "path": "privacy.html",
-  "sha256": "5fc0f0226bd2019e8ef3487035fde1d0167d184b567e7b2a3cceb9345a0d41f1"
+  "sha256": "cc81443d625aca5c285114691f4c752ebf9b5c522b9799233713e6b74bcfd776"
  },
  {
   "path": "robots.txt",
@@ -341,7 +473,7 @@
  },
  {
   "path": "services.html",
-  "sha256": "cba851cef2baeba14acf83cd247f4a48c1d170109ba4fe04b504d78cff271bad"
+  "sha256": "5ca26399345ced290f0915b631804e008bed0d40bae012705d799d2c721cd7ce"
  },
  {
   "path": "site.webmanifest",
@@ -353,6 +485,6 @@
  },
  {
   "path": "terms.html",
-  "sha256": "590fcbc35e65c54ee298932d241bb62c8c89168b21b0e9538074dae05e7738cc"
+  "sha256": "f0ebdd71f59aaa89eb00b35d975494324c7e5aed8d080c9b385715886e50a102"
  }
 ]
