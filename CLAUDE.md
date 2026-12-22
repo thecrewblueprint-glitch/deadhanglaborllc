@@ -24,4 +24,4 @@ The Pages workflow deploys accepted `main` after a PR is merged, rather than dep
 
 ---
 
-_Freshness 2026-12-22: read; stale current-state claims corrected; dated history left as written._
+_Freshness 2026-12-22: read; current-state claims checked, no correction needed._
