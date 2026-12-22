@@ -64,3 +64,7 @@ This is a public website repository, not the business records repository.
 Any AI agent working in this repository must read `AGENTS.md` first.
 
 This repository is governed by `50yearroadmap`'s `companies/deadhang-labor/` folder. The repository remains lightweight, but the owner adopted PR-first website change control on 2026-09-07 because `main` is production state.
+
+---
+
+_Freshness 2026-12-22: read; stale current-state claims corrected; dated history left as written._

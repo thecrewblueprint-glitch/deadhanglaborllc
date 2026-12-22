@@ -21,3 +21,7 @@ The 2026-08-24 review correctly concluded that this website does not need a dupl
 The owner revised the change-control portion on 2026-09-07: because `main` is production state, routine and substantive website changes now use a work branch and pull request before merge. See `AGENTS.md` for the controlling local rule.
 
 The Pages workflow deploys accepted `main` after a PR is merged, rather than deploying every direct push to `main`.
+
+---
+
+_Freshness 2026-12-22: read; stale current-state claims corrected; dated history left as written._
