@@ -65,7 +65,7 @@
  },
  {
   "path": "about.html",
-  "sha256": "1adf12124d5e9713c8e5949a01bc332768387b3c65669b046c9ceaf814f531b5"
+  "sha256": "57a862a32e095d880e03ac9b9fea55ddcaeb0711619137657037f29d5d4fd0c4"
  },
  {
   "path": "android-chrome-192.png",
@@ -81,11 +81,11 @@
  },
  {
   "path": "contact.html",
-  "sha256": "ff4de27775cb7a5ec57278cab3307e34e7c6084759a7fa3fb41beb28c41cadc2"
+  "sha256": "49d9b5b643d59957f1551f1a5ef47c01df070185559f0e3b858015e1bafa8c3e"
  },
  {
   "path": "cookies.html",
-  "sha256": "0bf17765edf521197d385c1ba7c6a0016ff4654a9f15cd40b868ff001813ffa1"
+  "sha256": "8a0876ac81b2a0173073a38b81e1f45721feee6ff2c4360f9acbff09c94c61c2"
  },
  {
   "path": "css/home-redesign.css",
@@ -377,7 +377,7 @@
  },
  {
   "path": "index.html",
-  "sha256": "5ec1e431bd7ff4a383cc2a546fc7eb56c50233cd3fd3b39189a9cc5b9134cc14"
+  "sha256": "fc075b4b9600c9bdc47c8c999f27645fbac16f9669172168456e45d08de99336"
  },
  {
   "path": "js/main.js",
@@ -461,11 +461,11 @@
  },
  {
   "path": "portfolio.html",
-  "sha256": "da583f41005d2e7ded7a421a3be5aa4ce8dee4ee125ab03df7a664fd712af3d1"
+  "sha256": "4b38a03a86c9df933dd7babd5e2e13f2dfc81a89ee4d71a6428aef139efab9ce"
  },
  {
   "path": "privacy.html",
-  "sha256": "cc81443d625aca5c285114691f4c752ebf9b5c522b9799233713e6b74bcfd776"
+  "sha256": "aa77d14b75818c9915af65da33ad8d53ca84baf4ab03027123973b11b819faca"
  },
  {
   "path": "robots.txt",
@@ -473,7 +473,7 @@
  },
  {
   "path": "services.html",
-  "sha256": "5ca26399345ced290f0915b631804e008bed0d40bae012705d799d2c721cd7ce"
+  "sha256": "afd340eac3730f508bbba9f26d09d0b603c3724432db8193498f3b431e21f5d0"
  },
  {
   "path": "site.webmanifest",
@@ -485,6 +485,6 @@
  },
  {
   "path": "terms.html",
-  "sha256": "f0ebdd71f59aaa89eb00b35d975494324c7e5aed8d080c9b385715886e50a102"
+  "sha256": "01eb28d426e209291770a7863c0b4131ab0c3cf5069079522405599baf4d805a"
  }
 ]
