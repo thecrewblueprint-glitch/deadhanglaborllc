@@ -376,6 +376,66 @@
   "sha256": "7b9234aae8ae216125c5f4ef4720f1797252c31f120d071b232ccb7038b8de1c"
  },
  {
+  "path": "images/work-amphitheater-sunset.jpg",
+  "sha256": "cb37d36a7668def8c554e2711de35c8b708396ae33a8bc4331f0286956157502"
+ },
+ {
+  "path": "images/work-boom-lifts-led-carts.jpg",
+  "sha256": "5953777c922762e43dfd5f16f4c321883e30eb4ed1d87edf7d0ce97b38fe918a"
+ },
+ {
+  "path": "images/work-crane-crew-selfie.jpg",
+  "sha256": "0d3b6140466e5c9a7a408a3563e0dbb8146aceb44f33604b4cea982e714c9cb8"
+ },
+ {
+  "path": "images/work-hondo-rodeo.jpg",
+  "sha256": "f5e939c7f7ec09edca9f8fbebe94f763337a85cd3507d15a6301aedc8e57f07f"
+ },
+ {
+  "path": "images/work-led-wall-build.jpg",
+  "sha256": "b1f3f38c3c4f035be5f7e64334e06c7c981a72996e41aacc29463cc0a57fa5a8"
+ },
+ {
+  "path": "images/work-led-walls-sunset.jpg",
+  "sha256": "6ebd346a30592760a781b4f4cc782bfc330e5fd636bedf0e2b46f98155fc2f6e"
+ },
+ {
+  "path": "images/work-lost-lands-main-stage.jpg",
+  "sha256": "c97bcfe9a179db555f7691f87e693a1a3c1ba3d939e6d9d0283963693329f513"
+ },
+ {
+  "path": "images/work-marquee-letter-d.jpg",
+  "sha256": "78f9519d8ae5e908f1d1d12ce3280b63a9e7518a63aa118c6f78bbc5c298d84f"
+ },
+ {
+  "path": "images/work-mural-selfie.jpg",
+  "sha256": "6874db4156ed900c1fc739e950a6f422b772b10824ccf8fd2e5d37d986165e3b"
+ },
+ {
+  "path": "images/work-showblock-crane.jpg",
+  "sha256": "e0f03d30f81e307148b459b3a38e27e58f25acc92b3df59cc26b0d6490af421c"
+ },
+ {
+  "path": "images/work-sunrise-miami.jpg",
+  "sha256": "06c8334afa83b0a7112288dee68eb72c18c5fe52fc4c99c8c71f1552b0d3e82d"
+ },
+ {
+  "path": "images/work-sunset-foh.jpg",
+  "sha256": "f732cf4017c49fe55522076f11c87b0984ea310a61c540ab939265d7858a193a"
+ },
+ {
+  "path": "images/work-truss-crane-pick-2.jpg",
+  "sha256": "cf3a03573eddb2ac76d918458b308352ab33cb1f34e05c524ed2a9a42315cef7"
+ },
+ {
+  "path": "images/work-truss-crane-pick.jpg",
+  "sha256": "99f78406ce73ea37eb16d141d133c61246b539ac341ede8c7ec838d683e16bad"
+ },
+ {
+  "path": "images/work-vice-city-selfie.jpg",
+  "sha256": "b85db258349fa81b7da32f77e2f2d6bb79fa5e11ac5707cc8498541269204020"
+ },
+ {
   "path": "index.html",
   "sha256": "fc075b4b9600c9bdc47c8c999f27645fbac16f9669172168456e45d08de99336"
  },
@@ -461,7 +521,7 @@
  },
  {
   "path": "portfolio.html",
-  "sha256": "4b38a03a86c9df933dd7babd5e2e13f2dfc81a89ee4d71a6428aef139efab9ce"
+  "sha256": "cbd6a081587c75a6bc98ce6fca141266b623775b2773bed14df1ae78a149abd9"
  },
  {
   "path": "privacy.html",
