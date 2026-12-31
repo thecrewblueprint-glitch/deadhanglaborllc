@@ -55,6 +55,13 @@ Write access to this repository itself likewise requires owner authorization. Te
 - Historical/source ZIPs and other redundant working artifacts may be removed only after the archive gate confirms an immutable object-storage copy, provenance/hash verification, and tested retrieval.
 - `ecosystem-archive-control` stores archive policy/manifests, not raw bulk archive packages.
 
+## Portfolio photo routing (owner decision, 2026-12-31)
+
+- Every owner-approved new work or portfolio photo belongs in the active Past Work photo carousel in the same change that adds the public image file. Add a descriptive caption and alternative text; preserve the original public image bytes and avoid duplicates by content hash.
+- Include work photos also used in the hero or other site sections. Brand logos, icons, social sharing graphics, and credentials are separate from the work-photo carousel.
+- Keep carousel counts and controls consistent with actual slides. Use lazy loading for photos outside the initial view and retain the existing reviewed production-artifact manifest and PR-first validation process.
+- For future single-page redesigns, route new work photos to the carousel on that page, including the Country Jam Montana followspot hero photo (`spotlight-6.jpg`) if the page uses it.
+
 ## Hosting boundary
 
 The current repository build/deploy path is GitHub Actions + GitHub Pages with the custom domain in `CNAME`. A separate cPanel or hosting account may exist outside this repo, but it is not an active deployment target here unless the owner explicitly changes that architecture.
