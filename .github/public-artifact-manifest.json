@@ -473,7 +473,7 @@
  },
  {
   "path": "index.html",
-  "sha256": "68421b7755c274135f8950f5e1d5b2c39eacfa7e5fd4e9150cf9c3c300048e2c"
+  "sha256": "ca3703aa4217bc6f833feb27d9156c3493369f45cd6b619a10ed7a7dbaf14694"
  },
  {
   "path": "js/main.js",
@@ -573,7 +573,7 @@
  },
  {
   "path": "site.webmanifest",
-  "sha256": "a2eeef714c33f2d8217f981249a98c27ec1cf156c6c7dc43eb9513fb75525c7b"
+  "sha256": "7eb374e1fd2db7c4ad073b500bfa0977a5072cb4f4d6981c4b5c98671ad563d9"
  },
  {
   "path": "sitemap.xml",
