@@ -80,6 +80,42 @@
   "sha256": "70792ba3bd38bded0f12fc33373979576fd42a377af5dcb13303a341cfa23e4c"
  },
  {
+  "path": "assets/apple-touch-icon.png",
+  "sha256": "5f9aaa94e13762ce4570fdefe6779af31ad1aba2340f406f525364868c0a0174"
+ },
+ {
+  "path": "assets/favicon-16.png",
+  "sha256": "3238d8bcce30f176244833b01127da6fa0a21875086e9e288489a71ff8bbfff4"
+ },
+ {
+  "path": "assets/favicon-32.png",
+  "sha256": "b3ffb5459a43e332ccda59af6adc37b8241d89a7ff7be85c1285f940a4c9c7ed"
+ },
+ {
+  "path": "assets/favicon-48.png",
+  "sha256": "3947be5c1e61c779cdc467e65c91a775b727aac3ef6c238e312f0647d37c57af"
+ },
+ {
+  "path": "assets/favicon.ico",
+  "sha256": "a51d64e0d48988442ae77cbc649c5cdbd396ce22a4978a1a609667cb51c3ff27"
+ },
+ {
+  "path": "assets/icon-192.png",
+  "sha256": "636280a4126a1f1f27893558d194c704c2e8d6e3eeb99f4999f19cc779cd3418"
+ },
+ {
+  "path": "assets/icon-512.png",
+  "sha256": "1c6107c6ad0a80329a8e1efaeddd01419c9bfd2f2ecd37eb0d19203c036c6577"
+ },
+ {
+  "path": "assets/logo-glow-clear.webp",
+  "sha256": "e7e016864ef093d26b50b77dc183cb8f4fa6695cefda530f53716e42d20eff01"
+ },
+ {
+  "path": "assets/og-image.jpg",
+  "sha256": "5b89792eeab233f814bcee7d3e4556f346366276da69b3b6af09508d25dc295a"
+ },
+ {
   "path": "contact.html",
   "sha256": "49d9b5b643d59957f1551f1a5ef47c01df070185559f0e3b858015e1bafa8c3e"
  },
@@ -437,7 +473,7 @@
  },
  {
   "path": "index.html",
-  "sha256": "fc075b4b9600c9bdc47c8c999f27645fbac16f9669172168456e45d08de99336"
+  "sha256": "68421b7755c274135f8950f5e1d5b2c39eacfa7e5fd4e9150cf9c3c300048e2c"
  },
  {
   "path": "js/main.js",
@@ -537,7 +573,7 @@
  },
  {
   "path": "site.webmanifest",
-  "sha256": "5835cf170eab5ff54f101fa57c04f2ad383af6a930d8bc0622fe7124cc4fb8b9"
+  "sha256": "a2eeef714c33f2d8217f981249a98c27ec1cf156c6c7dc43eb9513fb75525c7b"
  },
  {
   "path": "sitemap.xml",
