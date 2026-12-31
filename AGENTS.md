@@ -57,9 +57,10 @@ Write access to this repository itself likewise requires owner authorization. Te
 
 ## Portfolio photo routing (owner decision, 2026-12-31)
 
-- Every owner-approved new work or portfolio photo belongs in the active Past Work photo carousel in the same change that adds the public image file. Add a descriptive caption and alternative text; preserve the original public image bytes and avoid duplicates by content hash.
+- Every owner-approved new work or portfolio photo belongs in the active Past Work photo carousel in the same change that adds the public image file. Add a descriptive caption and alternative text; preserve the original public image bytes and avoid duplicates by content hash and visual comparison. Differently encoded copies of the same photo count once. Preserve source assets unless the owner authorizes removal; keep one carousel slide for each unique photo.
 - Include work photos also used in the hero or other site sections. Brand logos, icons, social sharing graphics, and credentials are separate from the work-photo carousel.
 - Keep carousel counts and controls consistent with actual slides. Use lazy loading for photos outside the initial view and retain the existing reviewed production-artifact manifest and PR-first validation process.
+- Confirm all local links, image sources, and carousel controls work during validation. Test navigation, keyboard controls, and inquiry links without sending a message.
 - For future single-page redesigns, route new work photos to the carousel on that page, including the Country Jam Montana followspot hero photo (`spotlight-6.jpg`) if the page uses it.
 
 ## Hosting boundary
